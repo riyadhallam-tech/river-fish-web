@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-obsidian: #040506;
+  --gold-primary: #d4af6a;
+  --gold-light: #f4e1b8;
+  --river-teal: #176e68;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-obsidian);
+  color: #f4efe6;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom luxury scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #040506;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #8f692d, #d4af6a);
+  border-radius: 999px;
+}
+
+/* Gold text shimmer */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #f4e1b8 0%, #d4af6a 45%, #b88b44 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Museum gallery frame styling */
+.gallery-frame {
+  border: 1px solid rgba(212, 175, 106, 0.28);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.75),
+    inset 0 0 0 1px rgba(244, 225, 184, 0.08);
+  background: rgba(8, 10, 13, 0.85);
+}
+
+/* Subtle glass card */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(16, 20, 26, 0.72) 0%,
+    rgba(6, 10, 12, 0.88) 100%
+  );
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 106, 0.16);
+}
+
+.glass-panel:hover {
+  border-color: rgba(212, 175, 106, 0.42);
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinReverseSlow {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 24s linear infinite;
+}
+
+.animate-spin-reverse-slow {
+  animation: spinReverseSlow 18s linear infinite;
+}
