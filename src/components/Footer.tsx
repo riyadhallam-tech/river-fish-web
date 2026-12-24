@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Clock, MapPin, MessageCircle } from "lucide-react";
-import { buildWhatsAppUrl, siteConfig } from "@/data/siteConfig";
+import { assetPath, buildWhatsAppUrl, siteConfig } from "@/data/siteConfig";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -42,7 +42,7 @@ export default function Footer() {
         >
           <div className="flex flex-col items-center gap-4 md:flex-row">
             <img
-              src="/images/river-fish-logo.png"
+              src={assetPath("/images/river-fish-logo.png")}
               alt={siteConfig.brandNameAr}
               className="h-20 w-20 object-contain mix-blend-screen"
             />

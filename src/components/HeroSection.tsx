@@ -10,7 +10,7 @@ import {
   Sparkles,
   Sun,
 } from "lucide-react";
-import { buildWhatsAppUrl, siteConfig } from "@/data/siteConfig";
+import { assetPath, buildWhatsAppUrl, siteConfig } from "@/data/siteConfig";
 import { CategoryId } from "@/data/catalog";
 import { riverAudio } from "@/lib/audio";
 
@@ -126,7 +126,7 @@ export default function HeroSection({ onSelectCategory }: HeroSectionProps) {
       <div className="relative z-10 mx-auto my-5 w-full max-w-5xl px-4 sm:px-6">
         <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-emerald-400/30 bg-obsidian-950 shadow-[0_30px_90px_rgba(0,0,0,0.75)] sm:aspect-[16/9]">
           <img
-            src="/images/aquascape-tank.jpg"
+            src={assetPath("/images/aquascape-tank.jpg")}
             alt="حوض ريملس بيولوجي مزروع بنباتات طبيعية حية"
             style={photoFocusStyle}
             className={`h-full w-full object-cover transition-all duration-700 ease-out ${photoFilterClass}`}

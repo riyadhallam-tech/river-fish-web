@@ -5,6 +5,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowLeft, Sparkles } from "lucide-react";
 import { CategoryId } from "@/data/catalog";
+import { assetPath } from "@/data/siteConfig";
 import { riverAudio } from "@/lib/audio";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -114,7 +115,7 @@ export default function WorldShowcaseSection({
       <div
         ref={bgRef}
         className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20 blur-[2px] will-change-transform"
-        style={{ backgroundImage: `url(${image})` }}
+        style={{ backgroundImage: `url(${assetPath(image)})` }}
         aria-hidden="true"
       />
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#06100E] via-[#06100E]/75 to-[#06100E]" />
@@ -182,7 +183,7 @@ export default function WorldShowcaseSection({
           >
             <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl">
               <img
-                src={secondaryImage ?? image}
+                src={assetPath(secondaryImage ?? image)}
                 alt={titleAr}
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />

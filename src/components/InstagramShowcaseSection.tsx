@@ -10,7 +10,7 @@ import {
   MessageCircle,
   Play,
 } from "lucide-react";
-import { buildWhatsAppUrl, siteConfig } from "@/data/siteConfig";
+import { assetPath, buildWhatsAppUrl, siteConfig } from "@/data/siteConfig";
 import { riverAudio } from "@/lib/audio";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -112,7 +112,7 @@ export default function InstagramShowcaseSection() {
             <div className="relative flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-gradient-to-tr from-gold-500 via-emerald-400 to-gold-200 p-[2px]">
               <div className="flex h-full w-full items-center justify-center rounded-full bg-obsidian-950 p-1.5">
                 <img
-                  src="/images/river-fish-logo.png"
+                  src={assetPath("/images/river-fish-logo.png")}
                   alt={siteConfig.brandNameAr}
                   className="h-full w-full object-contain mix-blend-screen"
                 />
@@ -165,7 +165,7 @@ export default function InstagramShowcaseSection() {
                 className="ig-card group relative aspect-square overflow-hidden rounded-2xl border border-white/10 bg-obsidian-950 shadow-xl transition duration-500 hover:border-emerald-400/50"
               >
                 <img
-                  src={post.image}
+                  src={assetPath(post.image)}
                   alt={post.caption}
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />

@@ -17,7 +17,7 @@ import {
   catalogItems,
   categories,
 } from "@/data/catalog";
-import { buildWhatsAppUrl } from "@/data/siteConfig";
+import { assetPath, buildWhatsAppUrl } from "@/data/siteConfig";
 import { riverAudio } from "@/lib/audio";
 
 gsap.registerPlugin(ScrollTrigger);
@@ -243,7 +243,7 @@ export default function CatalogSection({
               >
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-obsidian-900">
                   <img
-                    src={item.image}
+                    src={assetPath(item.image)}
                     alt={item.nameAr}
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                   />
@@ -355,7 +355,7 @@ export default function CatalogSection({
 
             <div className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl">
               <img
-                src={activeItem.image}
+                src={assetPath(activeItem.image)}
                 alt={activeItem.nameAr}
                 className="h-full w-full object-cover"
               />

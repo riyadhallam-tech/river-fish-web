@@ -1,7 +1,7 @@
 "use client";
 
 import { MessageCircle } from "lucide-react";
-import { buildWhatsAppUrl, siteConfig } from "@/data/siteConfig";
+import { assetPath, buildWhatsAppUrl, siteConfig } from "@/data/siteConfig";
 
 export default function Navbar() {
   return (
@@ -9,7 +9,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 sm:px-8">
         <a href="#hero" className="flex items-center gap-3">
           <img
-            src="/images/river-fish-logo.png"
+            src={assetPath("/images/river-fish-logo.png")}
             alt={siteConfig.brandNameAr}
             className="h-10 w-10 object-contain mix-blend-screen sm:h-11 sm:w-11"
           />

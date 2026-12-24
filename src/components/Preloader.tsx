@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { siteConfig } from "@/data/siteConfig";
+import { assetPath, siteConfig } from "@/data/siteConfig";
 
 interface PreloaderProps {
   onComplete: () => void;
@@ -96,7 +96,7 @@ export default function Preloader({ onComplete }: PreloaderProps) {
         {/* Center Logo */}
         <div className="relative z-10 flex h-32 w-32 items-center justify-center rounded-full bg-obsidian-950/90 p-2 shadow-[0_0_50px_rgba(212,175,106,0.2)]">
           <img
-            src="/images/river-fish-logo.png"
+            src={assetPath("/images/river-fish-logo.png")}
             alt={siteConfig.brandNameAr}
             className="h-full w-full object-contain mix-blend-screen"
           />
