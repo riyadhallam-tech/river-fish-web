@@ -5,6 +5,7 @@ import Preloader from "@/components/Preloader";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import BioCycleSection from "@/components/BioCycleSection";
+import BioTankCalculatorSection from "@/components/BioTankCalculatorSection";
 import WorldShowcaseSection from "@/components/WorldShowcaseSection";
 import PortalDivider from "@/components/PortalDivider";
 import CatalogSection from "@/components/CatalogSection";
@@ -38,6 +39,9 @@ export default function HomePage() {
 
       {/* 2. Interactive Biological Ecosystem Cycle & Bio vs Traditional Comparison */}
       <BioCycleSection />
+
+      {/* 2.5. Smart Biological Tank Calculator (inspired by GitHub AquariumStockCalc) */}
+      <BioTankCalculatorSection />
 
       {/* 3. Bespoke Rimless Planted Aquascapes Showcase */}
       <WorldShowcaseSection

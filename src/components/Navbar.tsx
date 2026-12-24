@@ -27,6 +27,9 @@ export default function Navbar() {
           <a href="#bio-tank" className="transition hover:text-emerald-300">
             الحوض البيولوجي
           </a>
+          <a href="#calculator" className="transition hover:text-emerald-300">
+            حاسبة الحوض
+          </a>
           <a href="#world-tanks" className="transition hover:text-emerald-300">
             الأحواض المزروعة
           </a>
